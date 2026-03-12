@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epixelab - Complete Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif
+        }
+        .overlapping-images {
+            position: relative;
+            min-height: 400px;
+        }
+          .img-front {
+            position: relative;
+            z-index: 10;
+            left: 0;
+            top: 0;
+            max-width: 50%;
+            ;
+        }
+        .img-back {
+            position: absolute;
+            right: 0;
+            top: 60px;
+            z-index: 5;
+            max-width: 80%;
+        }
+          
+        @media (max-width: 768px) {
+            .overlapping-images {
+                min-height: auto;
+                margin-top: 2rem;
+            }
+            
+            .img-front, .img-back {
+                position: relative;
+                max-width: 80%;
+                margin: 0 auto;
+            }
+            
+            .img-back {
+                top: -40px;
+                right: auto;
+                margin-top: -40px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Nav Bar -->
+       <nav class="bg-white py-4 px-4 md:px-8 lg:px-16 border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex items-center justify-between">
+            <!-- Logo -->
+            <div class="text-2xl font-bold text-indigo-700">Epixelab</div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-gray-800 hover:text-indigo-600 ">Home</a>
+                <a href="#" class="text-gray-800 hover:text-indigo-600 ">About Us</a>
+                <a href="#" class="text-gray-800 hover:text-indigo-600 ">Our App</a>
+                <a href="#" class="text-gray-800 hover:text-indigo-600 ">Contacts</a>
+            </div>
+            
+            <!-- Nav Buttons -->
+            <div class="hidden md:flex items-center space-x-3">
+                <a href="#" class="text-gray-500 hover:text-indigo-600 font-semibold">Log In</a>
+                <a href="#" class="bg-indigo-700 text-white px-4 py-2 rounded-lg hover:bg-indigo-900 transition">Sign up</a>
+            </div>
+        </div>
+       </nav>
+                    
+ 
+       <!-- 1st Section -->
+        <section class="py-12 md:py-20 px-4 md:px-8 lg:px-16">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <!-- Left Content -->
+                <div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                        We boost <br>growth for your<br> <span class="text-indigo-600">status business</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Our goal is top at the heart of creativity services industry as a digital creator.</p> 
+                    
+                   
+                     <div class="flex items-center space-x-8 mb-8">
+                        <div class="flex items-center space-x-2">
+                            <button class="font-medium text-gray-900 bg-indigo-100 px-4 py-3 rounded-lg">Get Started</button>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                             <button class="font-medium text-gray-900 bg-indigo-100 px-5 py-3 rounded-lg">Learn More</button>
+                        </div>
+                    </div>
+                </div> 
+                <!-- Overlapping Images -->
+                 <div class="overlapping-images">
+                    <img src="joyfulguy.png" alt="joyful guys" class="img-front rounded-lg shadow-xl">
+                    <img src="digitalgrowth.jpg" alt="Digital Growth" class="img-back rounded-lg shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section> 
+    <!-- 2nd Section -->
+      <section class="py-6 md:py-24 px-4 md:px-8 lg:px-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <p class="text-indigo-600 font-semibold text-sm uppercase tracking-wider mb-3">Services</p>
+                <h2 class="text-3xl md:text-4xl font-semibold text-gray-900">Our Vision & Our Goal</h2>
+            </div>
+            
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-3 gap-6 ">
+                <!-- Graphic Design -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-xl flex items-center justify-center mb-6 mx-auto">
+                        <img  class="rounded-full mt-5 mb-5 w-full h-auto mix-blend-multiply" src="gd2.jpg" alt="graphic design">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center">Graphic Design</h3>
+                    <p class="text-gray-600 leading-relaxed text-center">
+                        Create stunning visuals and brand identities that capture attention and communicate message effectively.
+                    </p>
+                    <div class=" flex items-center justify-center mt-2 "> 
+                        <button class="bg-indigo-100  bg-indigo-300 px-2 py-2 rounded-lg text-center hover:bg-indigo-200">Learn More</button>
+                    </div>
+                </div>
+                
+                <!-- Video Editing -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-xl flex items-center justify-center mb-6 mx-auto">
+                        <img class="rounded-full mt-5 mb-5 w-full h-auto mix-blend-multiply" src="video.jpg" alt="video editing">
+                    </div>
+                
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center">Video Editing</h3>
+                    <p class="text-gray-600 leading-relaxed text-center">
+                        Professional video editing services that bring your stories to life with smooth transitions and engaging effects.
+                    </p>
+                    <div class=" flex items-center justify-center mt-2 "> 
+                        <button class="bg-indigo-100 bg-indigo-300 px-2 py-2 rounded-lg text-center hover:bg-indigo-200 ">Learn More</button>
+                    </div>
+                </div>
+                
+                <!-- Digital Marketing -->
+                <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-xl flex items-center justify-center mb-6 mx-auto">
+                        <img class="rounded-full mt-5 mb-5 px-3 w-full h-auto mix-blend-multiply" src="digi.jpeg" alt="Digital Marketing">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3 text-center">Digital Marketing</h3>
+                    <p class="text-gray-600 leading-relaxed text-center">
+                        Strategic digital marketing solutions to grow your online presence and reach your target audience effectively.
+                    </p>
+                    <div class=" flex items-center justify-center mt-2 "> 
+                        <button class="bg-indigo-100 bg-indigo-300 px-2 py-2 rounded-lg text-center hover:bg-indigo-200 ">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 3rd Section -->
+<section class="bg-white py-16 px-4 md:px-8 lg:px-16">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+            <!-- Content -->
+            <div class="flex-1 text-center lg:text-left">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                    Many Blocks and <br class="hidden sm:block">Components
+                </h1>
+                <p class="text-gray-600 text-lg md:text-xl mb-8 max-w-2xl lg:max-w-none">
+                    Startup Framework contains components and complex blocks which can easily be integrated into almost any design.
+                </p>
+                <button class="text-white font-medium px-8 py-3 rounded-full transition duration-300 text-lg bg-gradient-to-r from-indigo-500 to-pink-400">
+                    Explore
+                </button>
+            </div>
+
+            <!-- Image Placeholder -->
+            <div class="flex-1 w-full ">
+                <div class=" aspect-square w-full overflow-hidden rounded-xl">
+                    <div class="">
+                        <img  class=" w-full h-full object-cover" src="bg.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- 4th Section -->
+     <section class="py-20 md:py-24 px-4 md:px-8 lg:px-15 bg-white">
+        <div class="max-w-7xl mx-auto ">
+            <!-- Section Header -->
+            <div class="text-center mb-12">
+                <p class="text-indigo-700 font-semibold text-md uppercase tracking-wider mb-3">TESTIMONIALS</p>
+                <h2 class="text-3xl md:text-4xl font-semibold text-gray-900 mb-4">What Clients say about us</h2>
+            </div>
+            
+            <!-- Testimonials Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <p class="text-gray-600 mb-6 italic">
+                        "Get a fully retina ready site when you build with Startup Framework. Websites look sharper and more gorgeous on devices with retina display support."
+                    </p>
+                    <div class="flex items-center py-3">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full mr-4">
+                            <img class="rounded-full" src="KC.jpg" alt="Karen Coleman">
+                        </div>
+                        <div> 
+                            <h4 class="font-bold text-gray-900">KAREN COLEMAN</h4>
+                            <p class="text-sm text-gray-500">CEO, TechStart</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <p class="text-gray-600 mb-6 italic">
+                        "As a business targeting high net worth individuals, we were looking for a slick, cool and minimalistic design for our website."
+                    </p>
+                    <div class="flex items-center py-3">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full mr-4">
+                            <img class="rounded-full" src="RF.jpg" alt=" Raylie Frame">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">RAYLIE FRAME</h4>
+                            <p class="text-sm text-gray-500">Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <p class="text-gray-600 mb-6 italic">
+                        "I've built my website with Startup just in one day, and it was ready-to-go."
+                    </p>
+                    <div class="flex items-center py-3">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full mr-4">
+                            <img class="rounded-full" src="GW.jpg" alt="Gene Whitfield">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">GENE WHITFIELD</h4>
+                            <p class="text-sm text-gray-500">Freelance Designer</p>
+                        </div>
+                    </div>
+                </div>
+                   <!-- Testimonial 4 -->
+                <div class="bg-gray-50 p-8 rounded-2xl">
+                    <p class="text-gray-600 mb-6 italic">
+                        "The most important part of the Startup Framework is the samples."
+                    </p>
+                    <div class="flex items-center py-3">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full mr-4">
+                            <img class="rounded-full" src="AK.jpg" alt="Allan Kim">
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">ALLAN KIM</h4>
+                            <p class="text-sm text-gray-500">CFO, Amazon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+   <!-- 5th section -->
+<section class="py-16 md:py-24 px-4 md:px-8 lg:px-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-12">
+                <p class="text-indigo-700 font-semibold text-md uppercase tracking-wider mb-3">OUR TEAM</p>
+                <h2 class="text-3xl md:text-4xl font-semibold text-gray-900">Meet The Team</h2>
+            </div>
+            
+            <!-- Team Grid -->
+            <div class="grid md:grid-cols-3 gap-7">
+                <!-- Team Member 1 -->
+                <div class="bg-white px-15 py-10 rounded-2xl border text-center">
+                    <div class="w-32 h-32 rounded-full mx-auto mb-4">
+                        <img class="rounded-full w-28 mx-auto" src="VL.jpg" alt="Vanessa Laird">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-700">Vanessa Laird</h3>
+                    <p class="text-indigo-400 py-2">UI DESIGNER</p>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="bg-white px-15 py-10 rounded-2xl border text-center">
+                    <div class="w-32 h-32 rounded-full mx-auto mb-4">
+                        <img class="rounded-full w-28 mx-auto " src="MC.jpg" alt="Mason Campbell">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-700">Mason Campbell</h3>
+                    <p class="text-indigo-400 py-2">UI DESIGNER</p>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="bg-white px-15 py-10 rounded-2xl border text-center">
+                    <div class="w-32 h-32 rounded-full mx-auto mb-4">
+                        <img class="rounded-full w-28 mx-auto" src="IE.jpg" alt="Irea Evans">
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-700">Irea Evans</h3>
+                    <p class="text-indigo-400 py-2">CLIENT MANAGER</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 6th Section -->
+<section class="py-16 md:py-24 px-4 md:px-8 lg:px-16 bg-indigo-50">
+    <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-5 ">
+         <p class="text-indigo-700 font-semibold text-md uppercase tracking-wider mb-3">OUR TEAM</p>
+         <h2 class="text-3xl  md:text-4xl font-bold text-gray-900 mb-4">Subscribe To Our Newsletter</h2>
+    </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <!--  Image -->
+            <div class="md:order-1">
+                <img src="nwsletter.jpg" 
+                     alt="Newsletter" 
+                     class="w-full h-auto mix-blend-multiply">
+            </div>
+            
+            <!-- Content -->
+            <div class="md:order-2 my-3 ">
+                <p class="text-gray-600 mb-8">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+                </p>
+                
+                <div class="flex flex-col space-y-2">
+                    <input 
+                        type="email" 
+                        placeholder="Please enter your email" 
+                        class="w-full px-6 py-3 my-2 rounded-full border border-gray-300 shadow-xl focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-transparent"
+                    >
+                    <button class="bg-indigo-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-800 transition whitespace-nowrap w-full sm:w-auto">
+                        Subscribe to our newsletter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="bg-gray-700 text-white py-12 px-4 md:px-8 lg:px-16">
+    <div class="max-w-7xl mx-auto">
+       
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+            <div class=" mb-2 md:mb-0 flex justify-between items-center">
+                <div class="text-2xl font-bold text-indigo-400 mb-2">Epixelab</div>
+                <p class="text-gray-400 text-sm p-5">© 2023 Pixelab. All rights reserved.</p>
+            </div>
+
+            <div class="flex flex-wrap gap-6 md:gap-8 lg:gap-12">
+                <h4 class="font-medium text-white hover:text-gray-900">Portfolio</h4>
+                <h4 class="font-medium text-white hover:text-gray-900">How it works</h4>
+                <h4 class="font-medium text-white hover:text-gray-900">Pricing</h4>
+                <h4 class="font-medium text-white hover:text-gray-900">About</h4>
+                <h4 class="font-medium text-white hover:text-gray-900">Login</h4>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
